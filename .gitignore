@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.warsh-tracker.yaml
+__pycache__/
+*.pyc
+data-cache/
+private/
+tracker-workspace/
+test-output/

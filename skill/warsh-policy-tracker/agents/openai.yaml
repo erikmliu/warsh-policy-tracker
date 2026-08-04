@@ -1,0 +1,4 @@
+interface:
+  display_name: "Warsh Policy Tracker"
+  short_description: "Track Warsh policy and market transmission"
+  default_prompt: "Use $warsh-policy-tracker to check for material Warsh policy developments and update the standing assessment."

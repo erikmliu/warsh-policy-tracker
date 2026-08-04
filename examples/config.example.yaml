@@ -1,0 +1,17 @@
+workspace: /path/to/local/Warsh Tracker
+timezone: Asia/Shanghai
+
+data_access:
+  fred: true
+  bloomberg: false
+  wind: false
+  pitchbook: false
+
+output:
+  default_depth: concise
+  charts: selective
+  causal_graphs: selective
+
+coverage:
+  china: full
+  private_markets: public-proxy
