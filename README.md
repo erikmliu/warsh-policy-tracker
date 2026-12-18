@@ -73,12 +73,15 @@ Warsh Tracker/
 ├── Event Index.md
 ├── Events/
 ├── Saved Reports/
+├── Reading the Fed.md   (optional)
 └── .tracker/
 ```
 
 No-change summaries, repeated outlook prose, exploratory searches, and temporary charts are not written to the research workspace by default.
 
 `Current Assessment.md` is the single living view and is updated in place. `Events/` preserves dated evidence and analytical revisions. `Saved Reports/` is not an automatic run archive: it is reserved for user-requested snapshots of the current assessment and important specialized reports that should remain frozen. Saved reports use dated filenames and coexist with the living assessment.
+
+`Reading the Fed.md` is an optional teaching page, turned on with `reading_page: true`. Each entry gives the situation, a prediction from the reader's own macro background, what happened, and the next number to watch.
 
 The standard product does not ask users to upload their own notes and does not create a `Sources/` folder. It works from public primary sources and configured data providers. Private material may inform an authorized personal run, but remains outside the tracker workspace and outside the distributable project.
 

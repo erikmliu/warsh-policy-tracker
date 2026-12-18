@@ -26,8 +26,9 @@ Maintain a cumulative, evidence-led record rather than starting from zero on eac
 6. Keep only qualifying events: implemented policy; formal proposals, appointments, rules, or programs; material changes in Warsh's expected path; meaningful support or resistance; consequential market or private-sector response; or China evidence that tests an earlier claim.
 7. Apply the event model and confidence labels in [analytical-framework.md](references/analytical-framework.md).
 8. Update the event ledger and living assessment only when evidence warrants it. Do not create a note for a no-change run.
-9. Record successful coverage, unavailable sources, data vintages, and unresolved follow-ups.
-10. Present the result at the configured depth using [output-and-writing.md](references/output-and-writing.md).
+9. If `reading_page` is true, add a teaching entry for each major event to `Reading the Fed.md`, following the reading-page format in [output-and-writing.md](references/output-and-writing.md). Update the ledger first, then teach from it.
+10. Record successful coverage, unavailable sources, data vintages, and unresolved follow-ups.
+11. Present the result at the configured depth using [output-and-writing.md](references/output-and-writing.md).
 
 ## Preserve research integrity
 

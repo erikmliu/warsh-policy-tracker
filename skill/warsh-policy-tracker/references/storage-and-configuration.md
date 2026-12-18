@@ -20,6 +20,8 @@ output:
   default_depth: concise
   charts: selective
   causal_graphs: selective
+  reading_page: false
+  reader_background: ""
 
 coverage:
   china: full
@@ -38,6 +40,7 @@ Use this restrained layout:
 Warsh Tracker/
 ├── Current Assessment.md
 ├── Event Index.md
+├── Reading the Fed.md   (only when reading_page is true)
 ├── Events/
 ├── Saved Reports/
 └── .tracker/
@@ -54,6 +57,8 @@ Write new qualifying events, dated revisions, living-assessment changes, follow-
 `Current Assessment.md` is the one living assessment and is updated in place. Historical changes belong in dated event notes and visible revision language, not parallel copies of the current assessment.
 
 `Saved Reports/` is opt-in archival space. Save a report there only when the user explicitly asks to freeze a dated version of the current assessment or to retain an important specialized report. Use `YYYY-MM-DD-short-report-slug.md`. Never save routine update responses there automatically.
+
+`Reading the Fed.md` is the teaching page. When `reading_page` is true, add one entry per major event in the format set by [output-and-writing.md](output-and-writing.md), newest first. The reader may highlight or comment on it, so never edit an existing entry except to add a dated line under its **What to watch**. Re-read the file right before writing.
 
 ## Coverage state
 

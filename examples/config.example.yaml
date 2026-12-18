@@ -11,6 +11,8 @@ output:
   default_depth: concise
   charts: selective
   causal_graphs: selective
+  reading_page: false
+  reader_background: ""
 
 coverage:
   china: full

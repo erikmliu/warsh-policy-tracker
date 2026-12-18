@@ -38,6 +38,30 @@ Prior view -> current view
 
 Use the table only when its repeated fields improve orientation. Keep interpretation in prose. For multiple events, abbreviate the cards and follow with only the assessment changes.
 
+## Reading page
+
+The ledger is the technical record. The reading page teaches the reader to follow policy with macro they already know. Use `reader_background` to decide what needs explaining. When `reading_page` is true, write for this page in plain language and present it to the reader instead of the decision view, unless they ask for the technical version.
+
+Write one entry per rate decision, and for any other event only if it changes the expected rate path or teaches a new mechanism. Aim for 250-400 words:
+
+```markdown
+## Dec 9, 2026: <what happened, in plain words, with the puzzle if there is one>
+
+**1. The situation** - the two or three facts the decision turned on
+**2. Your prediction** - what the reader's own model says should happen, step by step, including where it gives two answers
+**3. What happened** - the decision, whether the prediction matched, and the reason for any gap
+**4. What to watch** - the next number and date, and what each result would mean
+
+*Sources: ... Full record: [[event note]]*
+```
+
+- Define every Fed or market term where it first appears. Leave out terms the explanation doesn't need (operational rates, reserve-management details, basis-point curve spreads).
+- Make the prediction before revealing the outcome, using only facts known at the time.
+- When the model and the outcome differ, explain what the model leaves out. Don't present the Fed's choice as obvious.
+- State inference as inference, and name the main competing explanation.
+- When a watched number arrives, add one dated line under the old entry saying what it showed.
+- Skip no-change periods. Tell the reader nothing changed.
+
 ## Event ledger schema
 
 ```yaml
